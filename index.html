@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+ 
+    body{
+      display:flex;
+      justify-content: center;
+      align-items: center;
+      margin:0;
+      padding:0;
+      height:100vh;
+      
+    }
+    .container{
+      display:grid;
+      grid-template-columns: 320px 198px 153px 50px;
+      grid-template-rows: 414px 130px 155px 20px;
+      height:748px;
+      width:748px;
+      background-color:#000;
+      gap:9px;
+      
+    }
+  
+    .red-grid{
+      background-color:#E72F24;
+    }
+    .white1-grid{
+      background-color:#F0F1EC;
+      grid-column: span 3;
+    }
+    .white2-grid{
+      background-color:#F0F1EC;
+      grid-row: span 2;
+    }
+    .white3-grid{
+      background-color:#F0F1EC;
+      grid-column:span 2;
+      grid-row: span 2;
+    }
+    .blue-grid{
+      background-color:#004592;
+      border-bottom:10px solid #000;
+    }
+    .white4-grid{
+      background-color: #F0F1EC;
+      grid-row: span 2;
+    }
+    .white5-grid{
+      background-color:#F0F1EC;
+      
+    }
+    .yellow-grid{
+      background-color: #F9D01E;
+    }
+    .black-grid{
+      background-color:#232629;
+    }
+
+  </style>
+</head>
+
+<body>
+  <!--HTML code-->
+   <div class="container">
+    <div class="item red-grid"></div>
+    <div class="item white1-grid"></div>
+
+    <div class="item white2-grid"></div>
+    <div class="item white3-grid"></div>
+    <div class="item blue-grid"></div>
+
+    <div class="item white4-grid"></div>
+
+    <div class="item white5-grid"></div>
+    <div class="item yellow-grid"></div>
+    <div class="item black-grid"></div>
+    
+
+   </div>
+</body>
+
+</html>
